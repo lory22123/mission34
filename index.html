@@ -1,0 +1,109 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MISSION 34｜Special Operations</title><style>body{margin:0;background:#0b1712;min-height:100vh;display:grid;align-items:center}#mission34final{width:min(100%,1100px);margin:auto}</style></head><body>
+<div id="mission34final">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap');
+#mission34final{--green:#9de9b0;--muted:#89a898;position:relative;isolation:isolate;overflow:hidden;min-height:690px;background:radial-gradient(ellipse at 90% 8%,#1b402e,transparent 50%),#0b1712;color:#e3eee8;border:1px solid #355746;border-radius:20px;padding:clamp(18px,3.8vw,46px);font-family:'Nunito','Noto Sans TC','PingFang TC',sans-serif;box-sizing:border-box}
+#mission34final *{box-sizing:border-box}
+#mission34final:before{content:'';position:absolute;inset:0;z-index:-1;background-image:linear-gradient(#6bb8890c 1px,transparent 1px),linear-gradient(90deg,#6bb8890c 1px,transparent 1px);background-size:28px 28px;pointer-events:none}
+#mission34final .hidden{display:none!important}
+#mission34final header,#mission34final footer{display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--muted);font-weight:800;font-size:11px;letter-spacing:1.5px}
+#mission34final header{padding-bottom:17px;border-bottom:1px solid #294e3d}
+#mission34final footer{border-top:1px solid #294e3d;margin-top:26px;padding-top:17px}
+#mission34final .online:before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:#a0eab3;box-shadow:0 0 10px #89ffab;margin-right:7px;animation:f34pulse 2s infinite}
+#mission34final .eyebrow{font-size:11px;font-weight:800;letter-spacing:2.5px;color:#9ec5ac}
+#mission34final h1{font-size:clamp(38px,7.5vw,82px);line-height:.98;letter-spacing:1px;margin:18px 0;color:#d8f6e0;font-weight:900}
+#mission34final h2{font-size:clamp(23px,4vw,38px);margin:12px 0;font-weight:800;letter-spacing:1px}
+#mission34final p{font-size:clamp(14px,1.9vw,18px);line-height:1.9;margin:13px 0;color:#c6d9cb;font-weight:500}
+#mission34final .intro{display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:20px;padding:36px 0 27px}
+#mission34final .radar{aspect-ratio:1;width:100%;max-width:230px;margin:auto;border:1px solid #56886a;border-radius:50%;position:relative;overflow:hidden;background:radial-gradient(circle,#173d2a,#0b1c14)}
+#mission34final .ring{position:absolute;inset:14%;border:1px solid #56886a66;border-radius:50%}
+#mission34final .ring:nth-child(2){inset:30%}
+#mission34final .ring:nth-child(3){inset:44%}
+#mission34final .radar:before{content:'';position:absolute;left:50%;height:100%;border-left:1px solid #56886a66}
+#mission34final .radar:after{content:'';position:absolute;top:50%;width:100%;border-top:1px solid #56886a66}
+#mission34final .sweep{position:absolute;inset:0;border-radius:50%;background:conic-gradient(transparent 65%,#64d99505 78%,#64d99550 99%,#abffbd);animation:f34spin 6s linear infinite}
+#mission34final .blip{position:absolute;width:7px;height:7px;border-radius:50%;background:#b4ffc5;box-shadow:0 0 14px #b4ffc5;animation:f34pulse 2s infinite}
+#mission34final .panel{position:relative;padding:clamp(18px,3vw,30px);background:#14261de8;border:1px solid #355a46;border-radius:15px}
+#mission34final .panel:before{content:'';position:absolute;left:0;top:20px;width:3px;height:36px;background:#8ed5a1;pointer-events:none}
+#mission34final .meta{display:grid;grid-template-columns:1fr 1fr 1.5fr;gap:12px;padding-bottom:18px;border-bottom:1px solid #355a46;margin-bottom:18px}
+#mission34final .meta small{display:block;color:#8eae9b;font-size:10px;letter-spacing:1px;margin-bottom:6px}
+#mission34final .meta b{font-size:15px;color:#d1e9d8;font-weight:800}
+#mission34final .action{width:100%;padding:18px 12px;border:0;border-radius:11px;background:linear-gradient(105deg,#b4e9bf,#80cba0);color:#10271a;font-family:inherit;font-size:16px;letter-spacing:2px;font-weight:900;cursor:pointer;margin-top:22px;box-shadow:0 5px 25px #75d59916}
+#mission34final .center{text-align:center}
+#mission34final .lockcircle{width:108px;height:108px;margin:22px auto;display:grid;place-items:center;position:relative}
+#mission34final .lockcircle:before{content:'';position:absolute;inset:0;border:2px dashed #477b59;border-radius:50%;animation:f34spin 24s linear infinite;pointer-events:none}
+#mission34final .lockcircle:after{content:'';position:absolute;inset:12px;border:1px solid #477b5966;border-radius:50%;pointer-events:none}
+#mission34final .lockstatus{display:inline-block;border:1px solid #6b6241;background:#39332050;color:#ddc997;padding:6px 12px;border-radius:5px;font-size:10px;letter-spacing:2px;font-weight:800}
+#mission34final .slots{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:clamp(3px,1vw,10px);margin:26px 0 10px}
+#mission34final .slot{min-width:0;display:flex;flex-direction:column;align-items:center;gap:9px}
+#mission34final .slot input{position:static;display:block;visibility:visible;opacity:1;pointer-events:auto;min-width:0;width:100%;height:clamp(42px,9vw,85px);padding:0;margin:0;text-align:center;border:1px solid #51765d;border-radius:9px;background:#0a1a12;color:#e7f6eb;caret-color:#baffcb;font-family:'Nunito','Noto Sans TC',sans-serif;font-weight:900;font-size:clamp(17px,4vw,40px);line-height:normal;outline:none;text-transform:uppercase;appearance:none;-webkit-appearance:none}
+#mission34final .slot input:focus{border-color:#b8f7c9;box-shadow:0 0 0 2px #a1eeb43c;background:#162e20}
+#mission34final .slot input.good{background:#225b35;border-color:#91ffa7;color:#c1ffce;box-shadow:0 0 16px #86ff9c35}
+#mission34final .slot label{font-size:10px;font-weight:800;color:#89a898}
+#mission34final .hintrow{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:24px}
+#mission34final .hint{display:flex;align-items:center;gap:8px;background:#203a2a;color:#e4e9ca;border:1px solid #54715b;border-radius:10px;padding:11px 15px;white-space:nowrap;cursor:pointer;font-family:inherit;font-weight:800}
+#mission34final .message{font-size:12px;color:#a0bbaa;line-height:1.7;min-height:20px}
+#mission34final .steps{display:flex;gap:6px;align-items:center}
+#mission34final .steps i{height:4px;width:22px;border-radius:4px;background:#294c38}
+#mission34final .steps i.on{background:#a9e7b7;box-shadow:0 0 10px #9cffb344}
+#mission34final .finalhead{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:34px 0 25px}
+#mission34final .verified{border:1px solid #6fcf8c;border-radius:50%;width:80px;height:80px;display:grid;place-items:center;flex-shrink:0;box-shadow:0 0 30px #7fff9b18}
+#mission34final .stamp{display:inline-block;transform:rotate(-6deg);border:2px solid #739f80;color:#95c6a3;font-weight:900;font-size:12px;letter-spacing:2px;padding:7px 15px;margin:22px 0 0;border-radius:4px}
+#mission34final .unlock{position:absolute;inset:0;z-index:10;background:radial-gradient(ellipse,#17432b,#07150e 75%);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px}
+#mission34final .unlockring{position:relative;width:180px;height:180px;display:grid;place-items:center;margin:10px 0 28px}
+#mission34final .unlockring:before{content:'';position:absolute;inset:0;border:2px dashed #8affae;border-radius:50%;animation:f34spin 6s linear infinite}
+#mission34final .unlockring:after{content:'';position:absolute;inset:13px;border:2px solid #87fca36c;border-radius:50%;box-shadow:0 0 40px #8cffb330}
+#mission34final .shackle{transform-origin:25px 37px;animation:f34open .8s .2s both}
+#mission34final .unlocktitle{font-size:clamp(28px,6vw,62px);font-weight:900;letter-spacing:2px;color:#baffcb;text-shadow:0 0 25px #8affae66;animation:f34appear .6s .3s both}
+#mission34final .loading{height:5px;width:min(75%,330px);background:#244b31;overflow:hidden;border-radius:5px;margin:30px 0 15px}
+#mission34final .loading i{display:block;height:100%;width:0;background:#b3ffcb}
+#mission34final .running .loading i{animation:f34load 2.5s linear forwards}
+#mission34final .reset{border:0;background:none;color:#89a898;cursor:pointer;font-family:inherit;font-size:11px}
+@keyframes f34spin{to{transform:rotate(360deg)}}
+@keyframes f34pulse{50%{opacity:.45}}
+@keyframes f34open{to{transform:translate(-4px,-8px) rotate(-25deg)}}
+@keyframes f34load{to{width:100%}}
+@keyframes f34appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:480px){#mission34final{min-height:590px;padding:17px}#mission34final .panel{padding:17px 12px}#mission34final .meta{grid-template-columns:1fr 1fr}#mission34final .meta>div:last-child{grid-column:1/-1}#mission34final .slot input{border-radius:5px}#mission34final header{font-size:9px}#mission34final .eyebrow{font-size:10px}}
+@media(prefers-reduced-motion:reduce){#mission34final .sweep,#mission34final .lockcircle:before,#mission34final .unlockring:before{animation:none}}
+</style>
+<header><span>◈ SPECIAL OPERATIONS</span><span class="online">SECURE CONNECTION</span></header>
+<section id="f34p1"><div class="intro"><div><div class="eyebrow">CONFIDENTIAL · TOP SECRET</div><h1>MISSION<br>34<span style="color:#78c596">.</span></h1><div style="font-weight:700;letter-spacing:3px;color:#b0cbbb;font-size:15px">奕勳 34歲生日秘密行動</div></div><div><div class="radar"><div class="ring"></div><div class="ring"></div><div class="ring"></div><div class="sweep"></div><i class="blip" style="left:65%;top:28%"></i><i class="blip" style="left:30%;top:65%;animation-delay:.7s"></i><i class="blip" style="left:70%;top:69%;animation-delay:1.3s"></i></div><div class="eyebrow center" style="margin-top:12px">SCANNING / 034</div></div></div>
+<div class="panel"><div class="meta"><div><small>AGENT ID</small><b>特務編號：034</b></div><div><small>DIFFICULTY</small><b style="color:#c9c399">★★★☆☆</b></div><div><small>OBJECTIVE</small><b>取得神秘生日裝備</b></div></div><div class="eyebrow">MISSION BRIEFING / 任務簡報</div><p>你的房間內藏有10個秘密字母，請找出所有字母並破解裝備代號。</p><p style="color:#d8cba6;font-size:14px">⚠ 注意：猜出答案不代表任務完成。</p><div class="eyebrow" style="margin-top:24px">GOOD LUCK, AGENT 034.</div></div><button type="button" class="action" id="f34start">接受任務　→</button></section>
+<section id="f34p2" class="hidden"><div class="center" style="padding:28px 0 10px"><div class="eyebrow">OPERATION 02 / DECRYPTION</div><div class="lockcircle"><svg width="54" height="54" viewBox="0 0 64 64" fill="none" stroke="#a0dfb2" stroke-width="2.5" stroke-linecap="round"><rect x="15" y="28" width="34" height="29" rx="5"/><path d="M22 28V19a10 10 0 0120 0v9"/><circle cx="32" cy="40" r="3"/><path d="M32 43v6"/></svg></div><div class="lockstatus">● SYSTEM LOCKED</div><h2>破解裝備代號</h2><p>找出10個秘密字母，將它們排列成正確的裝備代號。</p></div><div class="panel"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><div class="eyebrow">ACCESS CODE</div><div style="font-size:10px;color:#93aa9a;letter-spacing:1px">10 CHARACTERS</div></div><div class="slots" id="f34slots">
+<div class="slot"><input id="f34c0" type="text" maxlength="1" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" aria-label="第1個字母"><label for="f34c0">01</label></div>
+<div class="slot"><input id="f34c1" type="text" maxlength="1" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" aria-label="第2個字母"><label for="f34c1">02</label></div>
+<div class="slot"><input id="f34c2" type="text" maxlength="1" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" aria-label="第3個字母"><label for="f34c2">03</label></div>
+<div class="slot"><input id="f34c3" type="text" maxlength="1" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" aria-label="第4個字母"><label for="f34c3">04</label></div>
+<div class="slot"><input id="f34c4" type="text" maxlength="1" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" aria-label="第5個字母"><label for="f34c4">05</label></div>
+<div class="slot"><input id="f34c5" type="text" maxlength="1" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" aria-label="第6個字母"><label for="f34c5">06</label></div>
+<div class="slot"><input id="f34c6" type="text" maxlength="1" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" aria-label="第7個字母"><label for="f34c6">07</label></div>
+<div class="slot"><input id="f34c7" type="text" maxlength="1" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" aria-label="第8個字母"><label for="f34c7">08</label></div>
+<div class="slot"><input id="f34c8" type="text" maxlength="1" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" aria-label="第9個字母"><label for="f34c8">09</label></div>
+<div class="slot"><input id="f34c9" type="text" maxlength="1" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" aria-label="第10個字母"><label for="f34c9">10</label></div>
+</div><div class="hintrow"><div class="message" id="f34msg" aria-live="polite">等待輸入裝備代號...</div><button type="button" class="hint" id="f34hint"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f0d68e" stroke-width="1.7" stroke-linecap="round"><path d="M9 18h6M10 22h4M8 14a7 7 0 118 0c-1 1-1 2-1 2H9s0-1-1-2Z"/></svg> 提示</button></div></div><button type="button" class="action" id="f34verify">確認裝備代號　→</button></section>
+<section id="f34p3" class="hidden"><div class="finalhead"><div><div class="eyebrow" style="color:#a4f3bb">ACCESS GRANTED / 授權成功</div><h2>尋找真正的禮物</h2></div><div class="verified"><svg width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="#a6f2bb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m12 24 8 8 17-19"/></svg></div></div><div class="panel" style="overflow:hidden"><svg style="position:absolute;right:-20px;bottom:-20px;width:190px;opacity:.07;pointer-events:none" viewBox="0 0 100 140" fill="none" stroke="#ccffda" stroke-width="2"><rect x="9" y="5" width="82" height="130" rx="10"/><path d="M27 33c0-22 46-22 46 0M22 42c0-36 56-36 56 0M20 60c-9-50 69-55 62-3M27 80c-4-13-4-24-2-34 5-27 49-25 50 3 1 33-14 48-14 66M35 113c14-29 20-45 18-63-1-10-12-12-16-3-4 11 3 23-2 39M44 121c15-29 24-52 20-76M46 54c2 21-6 41-16 55"/></svg><div class="eyebrow">CLASSIFIED FILE / 003</div><h2 style="font-size:clamp(30px,5vw,49px);margin-bottom:0">FINAL MISSION</h2><div style="color:#9bbba6;letter-spacing:3px">最終任務</div><div style="height:1px;background:#41654f;margin:24px 0"></div><p>恭喜你成功破解裝備代號。</p><p>但身為一名34歲的成熟男子，光知道答案是不夠的。</p><div style="border-left:2px solid #8bcca0;padding:7px 0 7px 17px;margin:24px 0"><div style="font-size:clamp(20px,3vw,30px);font-weight:800;line-height:1.7">請找到一個你每次出遠門，<br>都會帶著走的東西。</div><p>你的秘密裝備，正在裡面等著你。</p></div><div class="stamp">AUTHORIZED · 034</div></div><div class="center" style="padding-top:25px"><div style="font-size:17px;font-weight:900;letter-spacing:2px;color:#c8e6d1">HAPPY 34TH BIRTHDAY.</div><div class="eyebrow" style="margin-top:8px">GOOD LUCK ON YOUR NEXT MISSION.</div></div></section>
+<footer><div class="steps"><i class="on"></i><i></i><i></i><span id="f34stage">01 / 03</span></div><span id="f34foot">AGENT 034 · EYES ONLY</span><button type="button" class="reset hidden" id="f34reset">重新開始</button></footer>
+<div class="unlock hidden" id="f34unlock" role="status" aria-live="polite"><div class="eyebrow" style="margin-bottom:24px">SECURITY CLEARANCE APPROVED</div><div class="unlockring"><svg width="96" height="96" viewBox="0 0 80 80" fill="none" stroke="#b6ffca" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path class="shackle" d="M25 37V25a15 15 0 0130 0v12"/><rect x="17" y="37" width="46" height="35" rx="7" fill="#1b482b"/><path d="m30 54 7 7 14-15"/></svg></div><div class="unlocktitle">ACCESS GRANTED</div><div style="font-size:22px;font-weight:800;letter-spacing:4px;color:#bceaca;margin-top:16px">裝備代號破解成功</div><div class="loading"><i></i></div><div class="eyebrow">DECRYPTING FINAL MISSION...</div></div>
+<script>
+(function(){
+const root=document.getElementById('mission34final');
+const $=id=>root.querySelector('#'+id);
+const fields=Array.from(root.querySelectorAll('.slot input'));
+const answer='SUNGLASSES';
+let busy=false,timer;
+function letter(f){return f.value.normalize('NFKC').toUpperCase();}
+function page(n){
+for(let i=1;i<=3;i++)$('f34p'+i).classList.toggle('hidden',i!==n);
+$('f34stage').textContent='0'+n+' / 03';
+root.querySelectorAll('.steps i').forEach((el,i)=>el.classList.toggle('on',i<n));
+$('f34reset').classList.toggle('hidden',n!==3);
+$('f34foot').classList.toggle('hidden',n===3);
+}
+fields.forEach(function(f){f.addEventListener('input',function(){f.classList.remove('good');$('f34msg').textContent='';});});
+$('f34start').onclick=function(){page(2)};
+$('f34hint').onclick=function(){if(busy)return;let found=false;fields.forEach(function(f,i){const good=letter(f)===answer[i];f.classList.toggle('good',good);if(good)found=true;});$('f34msg').textContent=found?'綠燈代表字母及位置正確。':'目前尚無正確位置的字母。';};
+$('f34verify').onclick=function(){if(busy)return;if(fields.some(f=>!f.value)){$('f34msg').textContent='請輸入完整的10個英文字母。';return;}if(fields.map(letter).join('')!==answer){$('f34msg').textContent='裝備代號尚未破解，請再試一次。';return;}busy=true;if(fields.includes(document.activeElement))document.activeElement.blur();const u=$('f34unlock');u.classList.remove('hidden');u.classList.add('running');timer=setTimeout(function(){page(3);u.classList.add('hidden');u.classList.remove('running');busy=false;},2700);};
+$('f34reset').onclick=function(){clearTimeout(timer);busy=false;fields.forEach(function(f){f.value='';f.classList.remove('good')});$('f34msg').textContent='等待輸入裝備代號...';$('f34unlock').classList.add('hidden');$('f34unlock').classList.remove('running');page(1);};
+})();
+</script></div></body></html>
