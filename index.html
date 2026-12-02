@@ -100,7 +100,26 @@ root.querySelectorAll('.steps i').forEach((el,i)=>el.classList.toggle('on',i<n))
 $('f34reset').classList.toggle('hidden',n!==3);
 $('f34foot').classList.toggle('hidden',n===3);
 }
-fields.forEach(function(f){f.addEventListener('input',function(){f.classList.remove('good');$('f34msg').textContent='';});});
+fields.forEach(function(f,i){
+  let composing=false;
+  function advance(){
+    if(busy || composing || document.activeElement!==f || !/^[A-Z]$/.test(letter(f))) return;
+    const next=fields[i+1];
+    if(next) next.focus();
+  }
+  // Select existing text on focus or tap so native typing replaces it.
+  function selectExisting(){
+    if(!composing && f.value && document.activeElement===f) f.select();
+  }
+  f.addEventListener('focus',selectExisting);
+  f.addEventListener('click',selectExisting);
+  f.addEventListener('compositionstart',function(){composing=true;});
+  f.addEventListener('compositionend',function(){composing=false;advance();});
+  f.addEventListener('input',function(e){
+    f.classList.remove('good');$('f34msg').textContent='';
+    if(!e.isComposing && !composing) advance();
+  });
+});
 $('f34start').onclick=function(){page(2)};
 $('f34hint').onclick=function(){if(busy)return;let found=false;fields.forEach(function(f,i){const good=letter(f)===answer[i];f.classList.toggle('good',good);if(good)found=true;});$('f34msg').textContent=found?'綠燈代表字母及位置正確。':'目前尚無正確位置的字母。';};
 $('f34verify').onclick=function(){if(busy)return;if(fields.some(f=>!f.value)){$('f34msg').textContent='請輸入完整的10個英文字母。';return;}if(fields.map(letter).join('')!==answer){$('f34msg').textContent='裝備代號尚未破解，請再試一次。';return;}busy=true;if(fields.includes(document.activeElement))document.activeElement.blur();const u=$('f34unlock');u.classList.remove('hidden');u.classList.add('running');timer=setTimeout(function(){page(3);u.classList.add('hidden');u.classList.remove('running');busy=false;},2700);};
